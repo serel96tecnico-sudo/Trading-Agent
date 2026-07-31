@@ -1,0 +1,56 @@
+# Secrets
+.env
+.env.*
+
+# Context files con datos vivos/sensibles
+contex/portfolio.json
+contex/portfolio.json.bak-*
+contex/price_alerts.json
+contex/daily_state_*.json
+contex/ticker_universe_*.json
+contex/fundamentals_cache.json
+contex/vix_last.json
+contex/tv_drawn_levels.json
+
+# Output (reportes y logs)
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporales
+*.tmp
+*.log
+
+# Transcripts y archivos personales
+*.vtt
+transcript_clean.txt
+
+# Claude Code
+.claude/
+
+# Broker 3 positions (datos live sensibles)
+contex/broker3_positions.json
