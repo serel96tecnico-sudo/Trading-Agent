@@ -1,6 +1,7 @@
 # Secrets
 .env
 .env.*
+!.env.example
 
 # Context files con datos vivos/sensibles
 contex/portfolio.json
